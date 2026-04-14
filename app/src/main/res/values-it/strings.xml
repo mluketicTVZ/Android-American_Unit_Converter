@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--https://it.wikipedia.org/wiki/Sistema_consuetudinario_statunitense -->
+    <string name="app_name">KalkulatorLuketic</string>
+    <string name="app_title">Convertitore di Unità Americane</string>
+    <string name="hint_unit_1">Inserisci Valore 1</string>
+    <string name="hint_unit_2">Inserisci Valore 2</string>
+
+    <string name="conv_inch_cm">Pollice ↔ Centimetro</string>
+    <string name="conv_lb_kg">Libbra (pound) ↔ Chilogrammo</string>
+    <string name="conv_ft_m">Piede (foot) ↔ Metro</string>
+    <string name="conv_f_c">Fahrenheit ↔ Celsius</string>
+    <string name="conv_gal_l">Gallone ↔ Litro</string>
+
+    <string name="theme_title">Seleziona il tema:</string>
+</resources>

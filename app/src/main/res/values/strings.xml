@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">KalkulatorLuketic</string>
+    <string name="app_title">American Unit Converter</string>
+    <string name="hint_unit_1">Enter Value 1</string>
+    <string name="hint_unit_2">Enter Value 2</string>
+
+    <string name="conv_inch_cm">Inch ↔ Centimeter</string>
+    <string name="conv_lb_kg">Pound ↔ Kilogram</string>
+    <string name="conv_ft_m">Feet ↔ Meter</string>
+    <string name="conv_f_c">Fahrenheit ↔ Celsius</string>
+    <string name="conv_gal_l">Gallon ↔ Litre</string>
+
+    <string-array name="conversion_options">
+        <item>@string/conv_inch_cm</item>
+        <item>@string/conv_ft_m</item>
+        <item>@string/conv_lb_kg</item>
+        <item>@string/conv_gal_l</item>
+        <item>@string/conv_f_c</item>
+    </string-array>
+
+    <string name="theme_title">Select Color Palette:</string>
+
+    <string name="theme_default" translatable="false">Default (Light)</string>
+    <string name="theme_ocean" translatable="false">Ocean Blue</string>
+    <string name="theme_mint" translatable="false">Mint Green</string>
+
+    <string-array name="theme_options">
+        <item>@string/theme_default</item>
+        <item>@string/theme_ocean</item>
+        <item>@string/theme_mint</item>
+    </string-array>
+</resources>

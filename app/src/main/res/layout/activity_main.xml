@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="32dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_title"
+            android:textAlignment="center"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="32dp" />
+
+        <Spinner
+            android:id="@+id/spinner"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:entries="@array/conversion_options"
+            android:spinnerMode="dropdown"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_rounded"
+            android:padding="12dp"/>
+
+        <EditText
+            android:id="@+id/editTextNumberDecimal1"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="@string/hint_unit_1"
+            android:inputType="numberDecimal"
+            android:importantForAutofill="no"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_rounded"
+            android:padding="12dp"/>
+
+        <EditText
+            android:id="@+id/editTextNumberDecimal2"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="@string/hint_unit_2"
+            android:inputType="numberDecimal"
+            android:importantForAutofill="no"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:layout_marginBottom="32dp"
+            android:background="@drawable/bg_rounded"
+            android:padding="12dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#BDBDBD"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:id="@+id/tvThemeTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/theme_title"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+        <Spinner
+            android:id="@+id/spinnerTheme"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:entries="@array/theme_options"
+            android:background="@drawable/bg_rounded"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

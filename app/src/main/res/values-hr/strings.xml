@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--//https://hr.wikipedia.org/wiki/Ameri%C4%8Dki_sustav_mjera -->
+    <string name="app_name">KalkulatorLuketic</string>
+    <string name="app_title">Pretvarač Američkih Mjernih Jedinica</string>
+    <string name="hint_unit_1">Unesite Vrijednost 1</string>
+    <string name="hint_unit_2">Unesite Vrijednost 2</string>
+
+    <string name="conv_inch_cm">Palac (inch) ↔ Centimetar</string>
+    <string name="conv_lb_kg">Funta (pound) ↔ Kilogram</string>
+    <string name="conv_ft_m">Stopa (foot) ↔ Metar</string>
+    <string name="conv_f_c">Fahrenheit ↔ Celzijus</string>
+    <string name="conv_gal_l">Galon ↔ Litra</string>
+
+    <string name="theme_title">Odaberi temu:</string>
+</resources>
